@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dilanprogramer22.twa",
+        "sha256_cert_fingerprints": ["FC:F7:4F:85:84:7B:8E:E5:62:90:3E:9B:72:60:E9:A7:8A:1C:B4:43:11:4B:FD:FF:A7:4A:BC:6C:3B:8A:17:36"]
+      }
+    }]
